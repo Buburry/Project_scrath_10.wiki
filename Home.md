@@ -39,13 +39,6 @@ spacebar ---> ยิงเลเซอร์
 * (อธิบายการเล่มเกม เเละ Data set เเละการ trian )
   https://www.canva.com/design/DAFvnVMpF4k/Yh32Rj-VDBUPkLq2T_l4Pg/edit
 
-* ลิ้งค์ตัวเกม
-
-
-
-
-
-
 
 
 * รายชื่อสมาชิกกลุ่ม
@@ -55,6 +48,7 @@ spacebar ---> ยิงเลเซอร์
 4. นายอภิชา เลิศจินตนากิจ 660612162 หน้าที่หลัก : Designer
  
  * ภาพสมาชิกกลุ่ม
+
 
 
   
