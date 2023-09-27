@@ -4,14 +4,23 @@
 
 * (รูปปกเกม)
 https://user-images.githubusercontent.com/141741376/270896116-e2ff709d-4bb8-483f-96a6-9e696f503113.png
-(ตัวอย่างตัวเกมส์)
+
+* (ตัวอย่างตัวเกมส์)
 https://user-images.githubusercontent.com/141741376/270898135-4cdab7c6-ff9a-4ccf-91b3-c8af7fd5c9be.png
 https://user-images.githubusercontent.com/141741376/270898268-05e10932-24cb-444f-91e4-23ff296b1efa.png
 
 * (รูปอธิบายการเล่นหน้าเกมส์)(ปุ่ม)
 https://user-images.githubusercontent.com/141741376/267087068-36614f5c-5e45-45a0-a9b2-0a72060994bc.png
 
-
+* ปุ่มต่างๆ
+เคลื่อนที่
+w ---> เคลื่อนที่ขึ้น
+a ---> เคลื่อนที่ไปทางซ้าย
+s ---> เคลื่อนที่ลง
+d ---> เคลื่อนที่ไปทางขวา
+ยิง
+q ---> ยิงแบบกวาด
+spacebar ---> ยิงเลเซอร์
 
 
 
