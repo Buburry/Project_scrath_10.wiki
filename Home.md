@@ -3,7 +3,7 @@ Project AeroTen
 https://www.canva.com/design/DAFsy3tFEOo/knJIa1FSWYy0YwF32SVGyw/edit?utm_content=DAFsy3tFEOo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 * Concept 
 เกมนี้จะเล่าถึงว่าวันหนึ่งมีเอเลี่ยนมารุกรานโลกของเราและเราเป็นมนุษย์กลุ่มสุดท้ายที่อยู่รอดต้องใช้ยานเพื่อไปสู้กับเอเลี่ยน โดยเกมนี้เป็นเกมแนว space shooting  โดยสร้างตัวเกมส์ให้มี ไอเทมดรอปสุ่มจากลูกน้อง ไอเทมเปลี่ยนกระสุนและความเร็ว สะสมเพื่อเพื่อไปฆ่าบอสในเวฟสุดท้าย จะมีบอสทั้งหมด5ตัวไล่ตามความยาก
-ลิงค์เกมส์ https://scratch.mit.edu/projects/899315683
+ลิงค์เกมส์  https://scratch.mit.edu/projects/899315683
 * (รูปปกเกม)
 https://user-images.githubusercontent.com/141741376/270896116-e2ff709d-4bb8-483f-96a6-9e696f503113.png
 
