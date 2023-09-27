@@ -20,7 +20,7 @@ s ---> เคลื่อนที่ลง
 d ---> เคลื่อนที่ไปทางขวา
 q ---> ยิงแบบกวาด
 spacebar ---> ยิงเลเซอร์
-
+(ไอเทดรอป)https://user-images.githubusercontent.com/141811087/270902537-29390d8d-c58f-4b37-9d0d-43cb162a2280.png
 
 
     Project AeroTen X Teachable Machine
