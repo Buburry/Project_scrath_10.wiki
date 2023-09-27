@@ -31,7 +31,7 @@ spacebar ---> ยิงเลเซอร์
 (ยิงเลเซอร์)https://user-images.githubusercontent.com/141811087/270902648-a3aafad2-7e94-4fc0-9b7e-6ae4d6f0a869.png
 
 
-    *Project AeroTen X Teachable Machine*
+    *Project AeroTen X Teachable Machine* https://o365cmu-my.sharepoint.com/:f:/g/personal/phuriphat_yoosuwan_cmu_ac_th/Ehifp6fPtSNLka0Dxgn46gQB3jGM3CasDUeW-VICbK-7Ww?e=4AE013
 
 * Concept 
  เปลี่ยนเกมส์จากเกมที่นั่งเล่นกับที่เเละควบคุมโดยการใช้มือกดปุ่ม กลายเป็นเกมที่ได้ขยับท่าทางสามรถปรับเป็นเกมที่เล่นเพื่อความสนุกหรือปรับความไวใช้เพื่อเป็นเกมออกกำลังกายได้
