@@ -21,8 +21,8 @@ d ---> เคลื่อนที่ไปทางขวา
 q ---> ยิงแบบกวาด
 spacebar ---> ยิงเลเซอร์
 (ไอเทดรอป)https://user-images.githubusercontent.com/141811087/270902537-29390d8d-c58f-4b37-9d0d-43cb162a2280.png
-
-
+(ยิงกวาด)https://user-images.githubusercontent.com/141811087/270902589-6197905d-5f8c-4feb-b8b0-e95897b6168b.png
+(ยิงเลเซอร์)https://user-images.githubusercontent.com/141811087/270902648-a3aafad2-7e94-4fc0-9b7e-6ae4d6f0a869.png
     Project AeroTen X Teachable Machine
 
 * Concept 
